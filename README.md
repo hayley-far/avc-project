@@ -11,3 +11,4 @@
 | Role | Team Member | Description |
 --- | --- | ---
 Hardware | Nick | Making a prototype of the robot and figure out the best way to assemble all the elements (raspberry pi, battery, wheels, etc).
+Software | Amelie, Arushi, Hayley, Vista | Planning code functions by writing pseudo-code. As everyone will be involved with coding some functions, making the plan easy to understand so anyone can pick a function to write in the lab.˝
