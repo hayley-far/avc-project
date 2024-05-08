@@ -15,7 +15,7 @@ Software | Amelie, Arushi, Hayley, Vista | Planning code functions by writing ps
 Testing | All | Making sure our code compiles and functions. Testing the robot and changing code/thresholds when required.
 Coordinator | Hayley | Ensuring that our team is on track and following the roadmap as closely as possible. Checking in on everyone and organising 'team meetings' where we come together and see how our team is progressing. 
 
-**General Design of Software**
+**General Design of Software**<br/>
 Quadrant 1: Hayley
 Quadrant 2: Amelie
 Quadrant 3: Arushi
