@@ -10,4 +10,4 @@
 **Roles**
 | Role | Team Member | Description |
 --- | --- | ---
-Hardware | Nick | hhhgdhf
+Hardware | Nick | Making a prototype of the robot and figure out the best way to assemble all the elements (raspberry pi, battery, wheels, etc).
