@@ -12,4 +12,5 @@
 --- | --- | ---
 Hardware | Nick | Making a prototype of the robot and figure out the best way to assemble all the elements (raspberry pi, battery, wheels, etc).
 Software | Amelie, Arushi, Hayley, Vista | Planning code functions by writing pseudo-code. As everyone will be involved with coding some functions, making the plan easy to understand so anyone can pick a function to write in the lab.
-Testing | All | Making sure our code compiles and functions. Testing the robot and changing code/thresholds when required.˝
+Testing | All | Making sure our code compiles and functions. Testing the robot and changing code/thresholds when required.
+Coordinator | Hayley | Ensuring that our team is on track and following the roadmap as closely as possible. Checking in on everyone and organising 'team meetings' where we come together and see how our team is progressing. 
