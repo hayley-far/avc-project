@@ -10,3 +10,4 @@
 **Roles**
 | Role | Team Member | Description |
 --- | --- | ---
+Hardware | Nick | hhhgdhf
