@@ -16,7 +16,7 @@ Testing | All | Making sure our code compiles and functions. Testing the robot a
 Coordinator | Hayley | Ensuring that our team is on track and following the roadmap as closely as possible. Checking in on everyone and organising 'team meetings' where we come together and see how our team is progressing. 
 
 **General Design of Software**<br/>
-Quadrant 1: Hayley
-Quadrant 2: Amelie
-Quadrant 3: Arushi
-Quadrant 4: Vista
+Quadrant 1: Hayley<br/>
+Quadrant 2: Amelie<br/>
+Quadrant 3: Arushi<br/>
+Quadrant 4: Vista<br/>
