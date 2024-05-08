@@ -6,3 +6,7 @@
 - Amelie (chowwamel@ecs.vuw.ac.nz)
 - Hayley (farhayl@ecs.vuw.ac.nz)
 - Vista (mcnuttadam@ecs.vuw.ac.nz)
+
+**Roles**
+| Role | Team Member | Description |
+--- | --- | ---
