@@ -89,6 +89,36 @@ When we will do testing
 <ul>
 
 <u>Quadrant 4: Vista</u><br/>
+ 
+  open the display
+  take a picture
+set the number of runs to zero and check it until it reaches the specified number for every check that it is less than the specified number add one to the count.
+	take a picture
+create an integer value called red
+	create an integer value called green
+	create an integer value called blue
+	create an integer value called black
+  start checking rows and after each row check the next until 240 rows have been checked
+		start checking columns and after each column check the next until 320 columns have been checked
+ integer value red equals the value of the pixel that is on both the column and the row being checked
+		   integer value green equals the value of the pixel that is on both the column and the row being checked
+		    integer value blue equals the value of the pixel that is on both the column and the row being checked
+		integer value black equals the value of the pixel that is on both the column and the row being checked
+if int black is greater than -1,5*green and is greater than -1.5*blue and is greater than -1.5*red
+				set the pixel in the row and column that is being checked to RGB value 0,55,200
+Switch from line following to Cylinder tracking
+Detect where the cylinders are 
+Move towards the nearest cylinder but maintain a minimum distance
+	Constantly search for the finish line
+Move towards the next closest cylinder
+	Constantly search for the finish line
+If finish line not found 
+keep driving around cylinders until it is found
+If found finish line
+	Drive towards it,
+Avoid obstacles
+
+
 
 **General Design of Hardware**<br/>
 
