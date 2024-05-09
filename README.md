@@ -17,7 +17,14 @@ Coordinator | Hayley | Ensuring that our team is on track and following the road
 
 **General Design of Software**<br/>
 Quadrant 1: Hayley<br/>
-
+open_gate function:<br/>
+Set the address and port (given on the gate)<br/>
+Connect to the server, passing the address and port<br/>
+If connection was successful, return 1<br/>
+If not successful, print error and return false<br/>
+Create message "Please", passing the message<br/>
+Create an array to hold the response, receive from the server the response, and send it back<br/>
+Return true<br/>
 Quadrant 2: Amelie<br/>
 
 isBlack function:
