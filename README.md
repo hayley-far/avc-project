@@ -16,7 +16,7 @@ Testing | All | Making sure our code compiles and functions. Testing the robot a
 Coordinator | Hayley | Ensuring that our team is on track and following the roadmap as closely as possible. Checking in on everyone and organising 'team meetings' where we come together and see how our team is progressing. 
 
 **General Design of Software**<br/>
-Quadrant 1: Hayley<br/>
+<u>Quadrant 1: Hayley</u><br/>
 open_gate function:<br/>
 Set the address and port (given on the gate)<br/>
 Connect to the server, passing the address and port<br/>
@@ -25,7 +25,7 @@ If not successful, print error and return false<br/>
 Create message "Please", passing the message<br/>
 Create an array to hold the response, receive from the server the response, and send it back<br/>
 Return true<br/>
-Quadrant 2: Amelie<br/>
+<u>Quadrant 2: Amelie</u><br/>
 
 isBlack function:
 When white → r,g,b are all higher values near each other (not exactly 255, but could be around that)
@@ -38,7 +38,7 @@ For now 255/2 = around 128
 When we will do testing 
 <br/>
 
-Quadrant 3: Arushi<br/>
+<u>Quadrant 3: Arushi</u><br/>
 <br/>
 <b><p> Make sharp turns. Logic of direction section <p/><b/>
 <ul>
@@ -88,7 +88,7 @@ Quadrant 3: Arushi<br/>
 <li> Turn right 180 degrees <li/>
 <ul>
 
-Quadrant 4: Vista<br/>
+<u>Quadrant 4: Vista</u><br/>
 
 **General Design of Hardware**<br/>
 
