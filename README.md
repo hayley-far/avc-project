@@ -32,6 +32,55 @@ When we will do testing
 <br/>
 
 Quadrant 3: Arushi<br/>
+<br/>
+<b><p> Make sharp turns. Logic of direction section <p/><b/>
+<ul>
+<li> Make colors vector <li/> 
+<li> For each column in the middle row (row 160) <li/>
+<ul>
+<li> If the pixel is back <li/>
+<li> Add 1 to color vector <li/>
+<li> Else <li/>
+<li> Add 0 to color vector <li/>
+<ul/>
+<ul>
+<li> Set up total1 as 0 <li/>
+<li> For every element in color vector (color is either 1 or 0) <li/>
+<li> Add every element to total1 <li/>
+
+<li> Set up total2 as 0 <li/>
+<li> For every element from the 0th element to middle element (160) → LHS of screen <li/>
+<li> Add every element to total2 <li/>
+
+<li> Set up total3 as 0 <li/>
+<li> For every element from the middle element (160) to the last element  → RHS of screen <li/>
+<li> Add every element to total3 <li/>
+
+<li> If total1 is equal to (or in range of) 320 (total amount of pixels in camera width/row) <li/>
+<li> Turn left for 90 degrees <li/>
+
+<li> The else if parts will ONLY happen if total 1 ISN’T equal to 320 <li/>
+<li> ELSE If total2 is equal to (or in range of) 160 (amount of pixels in camera height/row) <li/>
+<li> Turn left for 90 degrees <li/>
+
+<li> ELSE If total2 is equal to (or in range of) 160 (amount of pixels in camera height/row) <li/>
+<li> Turn right for 90 degrees <li/>
+
+<li> Clear the color vector so that we can re-check white and black values AFTER the robot has turned <li/>
+<li> For each column in middle row (row 160) <li/>
+<li> If isBlack <li/>
+<li> Add 1 to vector <li/>
+<li> Else <li/>
+<li> Add 0 to vector <li/>
+
+<li> Set total4 as 0 <li/>
+<li> For every element in colors <li/>
+<li> Add the element to total4 <li/>
+
+<li> If total4 is less than a certain amount (to the point where hardly any black pixels are present) <li/>
+<li> Turn right 180 degrees <li/>
+<ul>
+
 Quadrant 4: Vista<br/>
 
 **General Design of Hardware**<br/>
