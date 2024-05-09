@@ -20,50 +20,12 @@ Quadrant 1: Hayley<br/>
 Quadrant 2: Amelie<br/>
 Quadrant 3: Arushi<br/>
 Quadrant 4: Vista<br/>
-Team 22 AVC Project
-
-Drafts:
-
-
-Setup:
-Engr101_2
-lib engr101 
-lib test (code that does stuff for the robot)
-
-Roles:
-Hardware: Nick, 
-Making a prototype of a basic version of the robot to figure out the best way to build and assemble a final robot 
-Camera right above wheels
-Making the hardware
-Testing: ALL.
-Making sure that it all works.
-Software: Amelie, Arushi, Hayley, Vista.
-Going over what functions our code should have and summarising the functionality of them. So when we come into the labs, each person should be able to understand what that function should do and can code it 
-Writing the code so our robot can actually do things.
-Coordinator: Hayley
-Co-ordinating everyone and making sure that everyone is on task.
-
-Contact Info
-Nick
-atkinsnich@ecs.vuw.ac.nz
-Arushi
-bhatnaarus@ecs.vuw.ac.nz
-Amelie
-chowwamel@ecs.vuw.ac.nz
-Hayley
-farhayl@ecs.vuw.ac.nz
-Vista
-mcnuttadam@ecs.vuw.ac.nz
 
 
 
-Lab A sessions:
-Tuesday 10 am: Vista, Hayley, Nick, Arushi.
-Wednesday: 10 am: Amelie
 
-Lab B session:
-Friday 10am: Everyone in the same lab
-As everyone is in the same lab, we will come together at the beginning of lab to discuss what we have done and how we are progressing as everyone is on the same page (have a team meeting) 
+
+
 
 Research:
 
