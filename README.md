@@ -25,18 +25,34 @@ If not successful, print error and return false<br/>
 Create message "Please", passing the message<br/>
 Create an array to hold the response, receive from the server the response, and send it back<br/>
 Return true<br/>
+
 <u>Quadrant 2: Amelie</u><br/>
 
 isBlack function:
-When white → r,g,b are all higher values near each other (not exactly 255, but could be around that)
-When black → r,g,b are all lower values near each other 
-get_pixel(row, col, 3) → returns average colour
-When is pixel white: when avg color is above threshold
-When is pixel black: when avg color is below threshold
-How do we decide threshold? 
-For now 255/2 = around 128
-When we will do testing 
+<li>When white → r,g,b are all higher values near each other (not exactly 255, but could be around that)<li/>
+<li>When black → r,g,b are all lower values near each other <li/>
+<li>get_pixel(row, col, 3) → returns average colour<li/>
+<li>When is pixel white: when avg color is above threshold<li/>
+<li>When is pixel black: when avg color is below threshold<li/>
+<li>Set the threshold for: 255/2 = around 128 <li/>
 <br/>
+
+
+Quadrant 2 function:
+<li>Get size of vector, divide by 2, this is the middle index<li/>
+<li>Get index of all the times when 1 occurs in the vector, and multiply it by the same index in the index vector.<li/><br/>
+
+If indexAvg < middleIndex
+TURN RIGHT (increase speed of left wheel)
+If indexAvg = middleIndex (or close to the middle)
+Continue straight
+If indexAvg > middleIndex
+TURN LEFT (increase speed of right wheel)<br/>
+Index vector (negative values (on the left) and positive values (on the right) with zero in the middle)<br/>
+Compare the isBlack function with the Index vector. (multiply the values together from the vectors with the same index and adding it all to the total)<br/>
+If the result is negative, robot needs to turn left
+If the result is positive, robot needs to turn right<br/>
+
 
 <u>Quadrant 3: Arushi</u><br/>
 <br/>
@@ -176,23 +192,6 @@ ssh pi@10.141.214.103
 To run file on raspberry pi
 make
 sudo ./q1
-
-Quadrant 2: Follow the line
-Pass blackPixel array 
-Get size of vector, divide by 2, this is the middle index 
-Get index of all the times when 1 occurs in vector → get the average of the index?
-If indexAvg < middleIndex
-TURN RIGHT (increase speed of left wheel)
-If indexAvg = middleIndex 
-Continue straight
-set_ 
-If indexAvg > middleIndex 
-TURN LEFT (increase speed of right wheel)
-Index vector (negative values (on the left) and positive values (on the right) with zero in the middle)
-Compare the isBlack function with the Index vector. (find the average)
-If the result is negative, robot needs to turn left
-If the result is positive, robot needs to turn right
-
 
 Quadrant 3: Make sharp turns. Logic of direction section
 Make colors vector 
