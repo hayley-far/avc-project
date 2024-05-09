@@ -18,7 +18,6 @@ int main() {
 	int blue;
 	int black;
 	int rubyPix = 0.0;
-	string rubyStatus = "Stolen!";
     // for all pixels in latest image
     for (int row = 0 ; row < 240 ; row++) {	//start checking rows and after each row check the next untill 240 rows have been checked
 		for (int col = 0; col < 320; col++) { // start checking colums and after each colums check the next untill 320 colums have been checked
