@@ -17,9 +17,12 @@ Coordinator | Hayley | Ensuring that our team is on track and following the road
 
 **General Design of Software**<br/>
 Quadrant 1: Hayley<br/>
+
 Quadrant 2: Amelie<br/>
 Quadrant 3: Arushi<br/>
 Quadrant 4: Vista<br/>
+
+**General Design of Hardware**<br/>
 
 
 
