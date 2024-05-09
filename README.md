@@ -19,6 +19,18 @@ Coordinator | Hayley | Ensuring that our team is on track and following the road
 Quadrant 1: Hayley<br/>
 
 Quadrant 2: Amelie<br/>
+
+isBlack function:
+When white → r,g,b are all higher values near each other (not exactly 255, but could be around that)
+When black → r,g,b are all lower values near each other 
+get_pixel(row, col, 3) → returns average colour
+When is pixel white: when avg color is above threshold
+When is pixel black: when avg color is below threshold
+How do we decide threshold? 
+For now 255/2 = around 128
+When we will do testing 
+<br/>
+
 Quadrant 3: Arushi<br/>
 Quadrant 4: Vista<br/>
 
@@ -51,17 +63,6 @@ Value of threshold better be adaptable (changing lightning conditions)Value of t
 
 n for left motor = 0
 n for right motor = 1
-
-
-isBlack function:
-When white → r,g,b are all higher values near each other (not exactly 255, but could be around that)
-When black → r,g,b are all lower values near each other 
-get_pixel(row, col, 3) → returns average colour
-When is pixel white: when avg color is above threshold
-When is pixel black: when avg color is below threshold
-How do we decide threshold? 
-For now 255/2 = around 128
-When we will do testing 
 
 turnRight function:
 Pass an angle to function
