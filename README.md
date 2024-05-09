@@ -28,14 +28,12 @@ Return true<br/>
 
 <b>Quadrant 2: Amelie</b><br/>
 isBlack function:
-<ul>
 <li>When white → r,g,b are all higher values near each other (not exactly 255, but could be around that)<li/>
 <li>When black → r,g,b are all lower values near each other <li/>
 <li>get_pixel(row, col, 3) → returns average colour<li/>
 <li>When is pixel white: when avg color is above threshold<li/>
 <li>When is pixel black: when avg color is below threshold<li/>
 <li>Set the threshold for: 255/2 = around 128 <li/>
-<ul/>
 <br/>
 
 
@@ -55,21 +53,16 @@ If the result is positive, robot needs to turn right<br/>
 
 <b>Quadrant 3: Arushi</b><br/>
 <p>turnLeft function<p/> 
-<ul>
 <li> pass an angle to the function <li/>
 <li> using a for loop, count from 0 to the angle number <li/>
 <li> move right wheel <li/>
-<ul/>
 <br/>
 <p>turnRight function<p/> 
-<ul>
 <li> pass an angle to the function <li/>
 <li> using a for loop, count from 0 to the angle number <li/>
 <li> move left wheel <li/>
-<ul/>
 <br/>
 <p>quadrant 3 function<p/>
-<ul>
 <b><p> Make sharp turns. Logic of direction section <p/><b/>
 <li> Make colors vector <li/> 
 <li> For each column in the middle row (row 160) <li/>
@@ -114,7 +107,6 @@ If the result is positive, robot needs to turn right<br/>
 <br/>
 <li> If total4 is less than a certain amount (to the point where hardly any black pixels are present) <li/>
 <li> Turn right 180 degrees <li/>
-<ul/>
 
 <b>Quadrant 4: Vista</b><br/>
 
