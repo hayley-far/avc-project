@@ -16,7 +16,7 @@ Testing | All | Making sure our code compiles and functions. Testing the robot a
 Coordinator | Hayley | Ensuring that our team is on track and following the roadmap as closely as possible. Checking in on everyone and organising 'team meetings' where we come together and see how our team is progressing. 
 
 **General Design of Software**<br/>
-<u>Quadrant 1: Hayley</u><br/>
+<b>Quadrant 1: Hayley</b><br/>
 open_gate function:<br/>
 Set the address and port (given on the gate)<br/>
 Connect to the server, passing the address and port<br/>
@@ -26,22 +26,22 @@ Create message "Please", passing the message<br/>
 Create an array to hold the response, receive from the server the response, and send it back<br/>
 Return true<br/>
 
-<u>Quadrant 2: Amelie</u><br/>
-
+<b>Quadrant 2: Amelie</b><br/>
 isBlack function:
+<ul>
 <li>When white → r,g,b are all higher values near each other (not exactly 255, but could be around that)<li/>
 <li>When black → r,g,b are all lower values near each other <li/>
 <li>get_pixel(row, col, 3) → returns average colour<li/>
 <li>When is pixel white: when avg color is above threshold<li/>
 <li>When is pixel black: when avg color is below threshold<li/>
 <li>Set the threshold for: 255/2 = around 128 <li/>
+<ul/>
 <br/>
 
 
 Quadrant 2 function:
 <li>Get size of vector, divide by 2, this is the middle index<li/>
-<li>Get index of all the times when 1 occurs in the vector, and multiply it by the same index in the index vector.<li/><br/>
-
+<li>Get index of all the times when 1 occurs in the vector, and multiply it by the same index in the index vector.<li/><br>
 If indexAvg < middleIndex
 TURN RIGHT (increase speed of left wheel)
 If indexAvg = middleIndex (or close to the middle)
@@ -53,72 +53,101 @@ Compare the isBlack function with the Index vector. (multiply the values togethe
 If the result is negative, robot needs to turn left
 If the result is positive, robot needs to turn right<br/>
 
-
-<u>Quadrant 3: Arushi</u><br/>
-<br/>
-<b><p> Make sharp turns. Logic of direction section <p/><b/>
+<b>Quadrant 3: Arushi</b><br/>
+<p>turnLeft function<p/> 
 <ul>
+<li> pass an angle to the function <li/>
+<li> using a for loop, count from 0 to the angle number <li/>
+<li> move right wheel <li/>
+<ul/>
+<br/>
+<p>turnRight function<p/> 
+<ul>
+<li> pass an angle to the function <li/>
+<li> using a for loop, count from 0 to the angle number <li/>
+<li> move left wheel <li/>
+<ul/>
+<br/>
+<p>quadrant 3 function<p/>
+<ul>
+<b><p> Make sharp turns. Logic of direction section <p/><b/>
 <li> Make colors vector <li/> 
 <li> For each column in the middle row (row 160) <li/>
-<ul>
+<br/>
 <li> If the pixel is back <li/>
 <li> Add 1 to color vector <li/>
 <li> Else <li/>
 <li> Add 0 to color vector <li/>
-<ul/>
-<ul>
+<br/>
 <li> Set up total1 as 0 <li/>
 <li> For every element in color vector (color is either 1 or 0) <li/>
 <li> Add every element to total1 <li/>
-
+<br/>
 <li> Set up total2 as 0 <li/>
 <li> For every element from the 0th element to middle element (160) → LHS of screen <li/>
 <li> Add every element to total2 <li/>
-
+<br/>
 <li> Set up total3 as 0 <li/>
 <li> For every element from the middle element (160) to the last element  → RHS of screen <li/>
 <li> Add every element to total3 <li/>
-
+<br/>
 <li> If total1 is equal to (or in range of) 320 (total amount of pixels in camera width/row) <li/>
 <li> Turn left for 90 degrees <li/>
-
+<br/>
 <li> The else if parts will ONLY happen if total 1 ISN’T equal to 320 <li/>
 <li> ELSE If total2 is equal to (or in range of) 160 (amount of pixels in camera height/row) <li/>
 <li> Turn left for 90 degrees <li/>
-
+<br/>
 <li> ELSE If total2 is equal to (or in range of) 160 (amount of pixels in camera height/row) <li/>
 <li> Turn right for 90 degrees <li/>
-
+<br/>
 <li> Clear the color vector so that we can re-check white and black values AFTER the robot has turned <li/>
 <li> For each column in middle row (row 160) <li/>
 <li> If isBlack <li/>
 <li> Add 1 to vector <li/>
 <li> Else <li/>
 <li> Add 0 to vector <li/>
-
+<br/>
 <li> Set total4 as 0 <li/>
 <li> For every element in colors <li/>
 <li> Add the element to total4 <li/>
-
+<br/>
 <li> If total4 is less than a certain amount (to the point where hardly any black pixels are present) <li/>
 <li> Turn right 180 degrees <li/>
-<ul>
+<ul/>
 
-<u>Quadrant 4: Vista</u><br/>
-  
+<b>Quadrant 4: Vista</b><br/>
 
-
+open the display
+  take a picture
+set the number of runs to zero and check it until it reaches the specified number for every check that it is less than the specified number add one to the count.
+	take a picture
+create an integer value called red
+	create an integer value called green
+	create an integer value called blue
+	create an integer value called black
+  start checking rows and after each row check the next until 240 rows have been checked
+		start checking columns and after each column check the next until 320 columns have been checked
+ integer value red equals the value of the pixel that is on both the column and the row being checked
+		   integer value green equals the value of the pixel that is on both the column and the row being checked
+		    integer value blue equals the value of the pixel that is on both the column and the row being checked
+		integer value black equals the value of the pixel that is on both the column and the row being checked
+if int black is greater than -1,5*green and is greater than -1.5*blue and is greater than -1.5*red
+				set the pixel in the row and column that is being checked to RGB value 0,55,200
+Switch from line following to Cylinder tracking
+Detect where the cylinders are 
+Move towards the nearest cylinder but maintain a minimum distance
+	Constantly search for the finish line
+Move towards the next closest cylinder
+	Constantly search for the finish line
+If finish line not found 
+keep driving around cylinders until it is found
+If found finish line
+	Drive towards it,
+Avoid obstacles
 
 **General Design of Hardware**<br/>
-
-
-
-
-
-
-
 Research:
-
 3/5/23
 The basic design of the robot (prototype) 
 Using popsicle sticks hot glued together make the base of the robot/car 
@@ -126,8 +155,6 @@ Drill holes and use the screwdriver to perhaps attach raspberry pie
 Start working on connecting the wheels on the popsicle stick base
 Assign roles
 Start planning software functions 
-
-
 
 13/5/2024
 The AVC plan is due.
@@ -243,37 +270,6 @@ Full row black: 90 degree turn left
 Only left half black: 90 degree turn left
 Only right half black: 180 degree turn (go back)
 Full row white: 180 degree turn (go back)
-
-Quadrant 4: 
-
-open the display
-  take a picture
-set the number of runs to zero and check it until it reaches the specified number for every check that it is less than the specified number add one to the count.
-	take a picture
-create an integer value called red
-	create an integer value called green
-	create an integer value called blue
-	create an integer value called black
-  start checking rows and after each row check the next until 240 rows have been checked
-		start checking columns and after each column check the next until 320 columns have been checked
- integer value red equals the value of the pixel that is on both the column and the row being checked
-		   integer value green equals the value of the pixel that is on both the column and the row being checked
-		    integer value blue equals the value of the pixel that is on both the column and the row being checked
-		integer value black equals the value of the pixel that is on both the column and the row being checked
-if int black is greater than -1,5*green and is greater than -1.5*blue and is greater than -1.5*red
-				set the pixel in the row and column that is being checked to RGB value 0,55,200
-Switch from line following to Cylinder tracking
-Detect where the cylinders are 
-Move towards the nearest cylinder but maintain a minimum distance
-	Constantly search for the finish line
-Move towards the next closest cylinder
-	Constantly search for the finish line
-If finish line not found 
-keep driving around cylinders until it is found
-If found finish line
-	Drive towards it,
-Avoid obstacles
-
 
 Road Map
 
