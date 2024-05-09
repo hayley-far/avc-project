@@ -28,12 +28,14 @@ Return true<br/>
 
 <b>Quadrant 2: Amelie</b><br/>
 isBlack function:
+<ul>
 *When white → r,g,b are all higher values near each other (not exactly 255, but could be around that)
 *When black → r,g,b are all lower values near each other
 *get_pixel(row, col, 3) → returns average colour
 *When is pixel white: when avg color is above threshold
 *When is pixel black: when avg color is below threshold
 *Set the threshold for: 255/2 = around 128
+<ul/>
 <br/>
 
 
