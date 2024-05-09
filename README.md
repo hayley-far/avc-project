@@ -28,18 +28,18 @@ Return true<br/>
 
 <b>Quadrant 2: Amelie</b><br/>
 isBlack function:
-<li>When white → r,g,b are all higher values near each other (not exactly 255, but could be around that)<li/>
-<li>When black → r,g,b are all lower values near each other <li/>
-<li>get_pixel(row, col, 3) → returns average colour<li/>
-<li>When is pixel white: when avg color is above threshold<li/>
-<li>When is pixel black: when avg color is below threshold<li/>
-<li>Set the threshold for: 255/2 = around 128 <li/>
+*When white → r,g,b are all higher values near each other (not exactly 255, but could be around that)
+*When black → r,g,b are all lower values near each other
+*get_pixel(row, col, 3) → returns average colour
+*When is pixel white: when avg color is above threshold
+*When is pixel black: when avg color is below threshold
+*Set the threshold for: 255/2 = around 128
 <br/>
 
 
 Quadrant 2 function:
-<li>Get size of vector, divide by 2, this is the middle index<li/>
-<li>Get index of all the times when 1 occurs in the vector, and multiply it by the same index in the index vector.<li/><br>
+*Get size of vector, divide by 2, this is the middle index
+*Get index of all the times when 1 occurs in the vector, and multiply it by the same index in the index vector.<br>
 If indexAvg < middleIndex
 TURN RIGHT (increase speed of left wheel)
 If indexAvg = middleIndex (or close to the middle)
