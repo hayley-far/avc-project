@@ -71,7 +71,7 @@ If the result is positive, robot needs to turn right<br/>
 <br/>
 <li> If the pixel is back
 <li> Add 1 to color vector
-<li> Else <li/>
+<li> Else
 <li> Add 0 to color vector
 <br/>
 <li> Set up total1 as 0
@@ -107,7 +107,7 @@ If the result is positive, robot needs to turn right<br/>
 <li> For every element in colors
 <li> Add the element to total4
 <br/>
-<li> If total4 is less than a certain amount (to the point where hardly any black pixels are present) <li/>
+<li> If total4 is less than a certain amount (to the point where hardly any black pixels are present)
 <li> Turn right 180 degrees
 
 <b>Quadrant 4: Vista</b><br/>
