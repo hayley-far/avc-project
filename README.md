@@ -59,12 +59,12 @@ If the result is positive, robot needs to turn right<br/>
 <li> pass an angle to the function
 <li> using a for loop, count from 0 to the angle number
 <li> move right wheel
-<br>
+<br/>
 <p>turnRight function<p/> 
 <li> pass an angle to the function
 <li> using a for loop, count from 0 to the angle number
 <li> move left wheel
-<br>
+<br/>
 <p>quadrant 3 function<p/>
 Make sharp turns. Logic of direction section <p/>
 <li> Make colors vector
