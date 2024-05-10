@@ -18,13 +18,13 @@ Coordinator | Hayley | Ensuring that our team is on track and following the road
 **General Design of Software**<br/>
 <b>Quadrant 1: Hayley</b><br/>
 open_gate function:<br/>
-Set the address and port (given on the gate)<br/>
-Connect to the server, passing the address and port<br/>
-If connection was successful, return 1<br/>
-If not successful, print error and return false<br/>
-Create message "Please", passing the message<br/>
-Create an array to hold the response, receive from the server the response, and send it back<br/>
-Return true<br/>
+<li>Set the address and port (given on the gate)<br/>
+<li>Connect to the server, passing the address and port<br/>
+<li>If connection was successful, return 1<br/>
+<li>If not successful, print error and return false<br/>
+<li>Create message "Please", passing the message<br/>
+<li>Create an array to hold the response, receive from the server the response, and send it back<br/>
+<li>Return true<br/>
 
 <b>Quadrant 2: Amelie</b><br/>
 isBlack function:
@@ -53,60 +53,51 @@ Compare the isBlack function with the Index vector. (multiply the values togethe
 If the result is negative, robot needs to turn left
 If the result is positive, robot needs to turn right<br/>
 
-<b>Quadrant 3: Arushi</b><br/>
+<b>Quadrant 3: Arushi</b>
+
 <p>turnLeft function<p/> 
 <li> pass an angle to the function
 <li> using a for loop, count from 0 to the angle number
 <li> move right wheel
-<br/>
+<br>
 <p>turnRight function<p/> 
 <li> pass an angle to the function
 <li> using a for loop, count from 0 to the angle number
 <li> move left wheel
-<br/>
+<br>
 <p>quadrant 3 function<p/>
-<b><p> Make sharp turns. Logic of direction section <p/><b/>
+Make sharp turns. Logic of direction section <p/>
 <li> Make colors vector
 <li> For each column in the middle row (row 160)
-<br/>
 <li> If the pixel is back
 <li> Add 1 to color vector
 <li> Else
 <li> Add 0 to color vector
-<br/>
 <li> Set up total1 as 0
 <li> For every element in color vector (color is either 1 or 0)
 <li> Add every element to total1
-<br/>
 <li> Set up total2 as 0
 <li> For every element from the 0th element to middle element (160) → LHS of screen
 <li> Add every element to total2
-<br/>
 <li> Set up total3 as 0
 <li> For every element from the middle element (160) to the last element  → RHS of screen
 <li> Add every element to total3
-<br/>
 <li> If total1 is equal to (or in range of) 320 (total amount of pixels in camera width/row)
 <li> Turn left for 90 degrees
-<br/>
 <li> The else if parts will ONLY happen if total 1 ISN’T equal to 320
 <li> ELSE If total2 is equal to (or in range of) 160 (amount of pixels in camera height/row)
 <li> Turn left for 90 degrees
-<br/>
 <li> ELSE If total2 is equal to (or in range of) 160 (amount of pixels in camera height/row)
 <li> Turn right for 90 degrees
-<br/>
 <li> Clear the color vector so that we can re-check white and black values AFTER the robot has turned
 <li> For each column in middle row (row 160)
 <li> If isBlack
 <li> Add 1 to vector
 <li> Else
 <li> Add 0 to vector
-<br/>
 <li> Set total4 as 0
 <li> For every element in colors
 <li> Add the element to total4
-<br/>
 <li> If total4 is less than a certain amount (to the point where hardly any black pixels are present)
 <li> Turn right 180 degrees
 
