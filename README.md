@@ -55,60 +55,60 @@ If the result is positive, robot needs to turn right<br/>
 
 <b>Quadrant 3: Arushi</b><br/>
 <p>turnLeft function<p/> 
-<li> pass an angle to the function <li/>
-<li> using a for loop, count from 0 to the angle number <li/>
-<li> move right wheel <li/>
+<li> pass an angle to the function
+<li> using a for loop, count from 0 to the angle number
+<li> move right wheel
 <br/>
 <p>turnRight function<p/> 
-<li> pass an angle to the function <li/>
-<li> using a for loop, count from 0 to the angle number <li/>
-<li> move left wheel <li/>
+<li> pass an angle to the function
+<li> using a for loop, count from 0 to the angle number
+<li> move left wheel
 <br/>
 <p>quadrant 3 function<p/>
 <b><p> Make sharp turns. Logic of direction section <p/><b/>
-<li> Make colors vector <li/> 
-<li> For each column in the middle row (row 160) <li/>
+<li> Make colors vector
+<li> For each column in the middle row (row 160)
 <br/>
-<li> If the pixel is back <li/>
-<li> Add 1 to color vector <li/>
+<li> If the pixel is back
+<li> Add 1 to color vector
 <li> Else <li/>
-<li> Add 0 to color vector <li/>
+<li> Add 0 to color vector
 <br/>
-<li> Set up total1 as 0 <li/>
-<li> For every element in color vector (color is either 1 or 0) <li/>
-<li> Add every element to total1 <li/>
+<li> Set up total1 as 0
+<li> For every element in color vector (color is either 1 or 0)
+<li> Add every element to total1
 <br/>
-<li> Set up total2 as 0 <li/>
-<li> For every element from the 0th element to middle element (160) → LHS of screen <li/>
-<li> Add every element to total2 <li/>
+<li> Set up total2 as 0
+<li> For every element from the 0th element to middle element (160) → LHS of screen
+<li> Add every element to total2
 <br/>
-<li> Set up total3 as 0 <li/>
-<li> For every element from the middle element (160) to the last element  → RHS of screen <li/>
-<li> Add every element to total3 <li/>
+<li> Set up total3 as 0
+<li> For every element from the middle element (160) to the last element  → RHS of screen
+<li> Add every element to total3
 <br/>
-<li> If total1 is equal to (or in range of) 320 (total amount of pixels in camera width/row) <li/>
-<li> Turn left for 90 degrees <li/>
+<li> If total1 is equal to (or in range of) 320 (total amount of pixels in camera width/row)
+<li> Turn left for 90 degrees
 <br/>
-<li> The else if parts will ONLY happen if total 1 ISN’T equal to 320 <li/>
-<li> ELSE If total2 is equal to (or in range of) 160 (amount of pixels in camera height/row) <li/>
-<li> Turn left for 90 degrees <li/>
+<li> The else if parts will ONLY happen if total 1 ISN’T equal to 320
+<li> ELSE If total2 is equal to (or in range of) 160 (amount of pixels in camera height/row)
+<li> Turn left for 90 degrees
 <br/>
-<li> ELSE If total2 is equal to (or in range of) 160 (amount of pixels in camera height/row) <li/>
-<li> Turn right for 90 degrees <li/>
+<li> ELSE If total2 is equal to (or in range of) 160 (amount of pixels in camera height/row)
+<li> Turn right for 90 degrees
 <br/>
-<li> Clear the color vector so that we can re-check white and black values AFTER the robot has turned <li/>
-<li> For each column in middle row (row 160) <li/>
-<li> If isBlack <li/>
-<li> Add 1 to vector <li/>
-<li> Else <li/>
-<li> Add 0 to vector <li/>
+<li> Clear the color vector so that we can re-check white and black values AFTER the robot has turned
+<li> For each column in middle row (row 160)
+<li> If isBlack
+<li> Add 1 to vector
+<li> Else
+<li> Add 0 to vector
 <br/>
-<li> Set total4 as 0 <li/>
-<li> For every element in colors <li/>
-<li> Add the element to total4 <li/>
+<li> Set total4 as 0
+<li> For every element in colors
+<li> Add the element to total4
 <br/>
 <li> If total4 is less than a certain amount (to the point where hardly any black pixels are present) <li/>
-<li> Turn right 180 degrees <li/>
+<li> Turn right 180 degrees
 
 <b>Quadrant 4: Vista</b><br/>
 
