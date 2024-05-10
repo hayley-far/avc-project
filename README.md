@@ -148,8 +148,14 @@ need to do
 --- | --- | --- | ---
 3/5/24 | Designing and building the robot. Testing that it works (motors) | Nick | 10/5/24
 3/5/24 | Software Planning. Writing pseudocode for qudrants and isBlack function | Hayley - Q1<br/> Amelie - Q2, isBlack<br/> Arushi - Q3, isBlack, turnLeft, turnRight<br/> Vista - Q4 | 8/5/24
+8/5/24 | AVC Plan | All | 13/5/24
 8/5/24 | Writing code for functions and quadrants (not debugged or tested) | Hayley - Q1<br/> Amelie - Q2, isBlack<br/> Arushi - Q3, isBlack, turnLeft, turnRight, isRed | 13/5/24
 13/5/24 | Debugging and testing, Q1 and Q2 and functions | Amelie, Arushi, Hayley | 17/5/24
 13/5/24 | Start writing Q4 code | Vista | 15/5/24
-
-
+13/5/24 | Start making a function to move the robot forward and add this to the quadrants (pseudocode and writing) | Hayley, Nick | 17/5/24
+13/5/24 | AVC Progress Report | All | 23/5/24
+17/5/24 | Combining Q1 and Q2 (including functions) and test to see if it works (pseudocode and code) | Amelie, Arushi, Hayley | 21/5/24
+20/5/24 | Debugging and testing, Q3 and Q4 | Arushi, Vista | 24/5/24
+22/5/24 | Adding Q3 and Q4 to main function | Arushi, Nick | 26/5/24
+29/5/24 | Extra Days<br/>Mistakes, Better code, extra time if we fall behind | All | 30/5/24
+-- | Project 3 testing/grading | All | 31/5/24
