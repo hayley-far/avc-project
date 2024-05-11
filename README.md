@@ -58,8 +58,9 @@ If the result is positive, robot needs to turn right<br/>
 <p>turnLeft function<p/> 
 <li> pass an angle to the function
 <li> using a for loop, count from 0 to the angle number
-<li> move right wheel<br/>
-</br>
+<li> move right wheel
+<br/>
+<br/>
 <p>turnRight function<p/> 
 <li> pass an angle to the function
 <li> using a for loop, count from 0 to the angle number
