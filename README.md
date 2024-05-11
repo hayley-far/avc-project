@@ -58,7 +58,7 @@ If the result is positive, robot needs to turn right<br/>
 <p>turnLeft function<p/> 
 <li> pass an angle to the function
 <li> using a for loop, count from 0 to the angle number
-<li> move right wheel<br>
+<li> move right wheel<br/>
 </br>
 <p>turnRight function<p/> 
 <li> pass an angle to the function
@@ -99,7 +99,7 @@ If the result is positive, robot needs to turn right<br/>
 <li> Add the element to total4
 <li> If total4 is less than a certain amount (to the point where hardly any black pixels are present)
 <li> Turn right 180 degrees
-
+<br/>
 <b>Quadrant 4: Vista</b><br/>
 
 <li>open the display
