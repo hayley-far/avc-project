@@ -24,7 +24,7 @@ open_gate function:<br/>
 <li>If not successful, print error and return false<br/>
 <li>Create message "Please", passing the message<br/>
 <li>Create an array to hold the response, receive from the server the response, and send it back<br/>
-<li>Return true<br/>
+<li>Return true<br/><br/>
 
 <b>Quadrant 2: Amelie</b><br/>
 isBlack function:
@@ -100,7 +100,7 @@ If the result is positive, robot needs to turn right<br/>
 <li> Add the element to total4
 <li> If total4 is less than a certain amount (to the point where hardly any black pixels are present)
 <li> Turn right 180 degrees
-<br/>
+<br/><br/>
 <b>Quadrant 4: Vista</b><br/>
 
 <li>open the display
@@ -129,10 +129,10 @@ If the result is positive, robot needs to turn right<br/>
 	<li>keep driving around cylinders until it is found
 <li>If found finish line
 	<li>Drive towards it,
-<li>Avoid obstacles
+<li>Avoid obstacles<br/>
 
 **General Design of Hardware**<br/>
-need to do
+[]
 
 **Road Map**
 | Start Date | Task Description | Responsible Team Member | End Date |
@@ -149,4 +149,4 @@ need to do
 20/5/24 | Debugging and testing, Q3 and Q4 | Arushi, Vista | 24/5/24
 22/5/24 | Adding Q3 and Q4 to main function | Arushi, Nick | 26/5/24
 29/5/24 | Extra Days<br/>Mistakes, Better code, extra time if we fall behind | All | 30/5/24
--- | Project 3 testing/grading | All | 31/5/24
+-- | Robot Demonstration/Testing | All | 31/5/24
