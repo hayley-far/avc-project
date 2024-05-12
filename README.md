@@ -29,29 +29,26 @@ open_gate function:<br/>
 <b>Quadrant 2: Amelie</b><br/>
 isBlack function:
 <ul>
-*When white → r,g,b are all higher values near each other (not exactly 255, but could be around that)
-*When black → r,g,b are all lower values near each other
-*get_pixel(row, col, 3) → returns average colour
-*When is pixel white: when avg color is above threshold
-*When is pixel black: when avg color is below threshold
-*Set the threshold for: 255/2 = around 128
+<li>When white → r,g,b are all higher values near each other (not exactly 255, but could be around that)
+<li>When black → r,g,b are all lower values near each other
+<li>get_pixel(row, col, 3) → returns average colour
+<li>When is pixel white: when avg color is above threshold
+<li>When is pixel black: when avg color is below threshold
+<li>Set the threshold for: 255/2 = around 128
 <ul/>
 <br/>
 
 
-Quadrant 2 function:
-*Get size of vector, divide by 2, this is the middle index
-*Get index of all the times when 1 occurs in the vector, and multiply it by the same index in the index vector.<br>
-If indexAvg < middleIndex
-TURN RIGHT (increase speed of left wheel)
-If indexAvg = middleIndex (or close to the middle)
-Continue straight
-If indexAvg > middleIndex
-TURN LEFT (increase speed of right wheel)<br/>
-Index vector (negative values (on the left) and positive values (on the right) with zero in the middle)<br/>
-Compare the isBlack function with the Index vector. (multiply the values together from the vectors with the same index and adding it all to the total)<br/>
-If the result is negative, robot needs to turn left
-If the result is positive, robot needs to turn right<br/>
+Quadrant 2 function:<br/>
+<li>Get size of vector, divide by 2, this is the middle index
+<li>Get index of all the times when 1 occurs in the vector, and multiply it by the same index in the index vector.<br>
+<li>If indexAvg < middleIndex: TURN RIGHT (increase speed of left wheel)
+<li>If indexAvg = middleIndex (or close to the middle): Continue straight
+<>If indexAvg > middleIndex: TURN LEFT (increase speed of right wheel)<br/>
+<li>Index vector (negative values (on the left) and positive values (on the right) with zero in the middle)<br/>
+<li>Compare the isBlack function with the Index vector. (multiply the values together from the vectors with the same index and adding it all to the total)<br/>
+<li>If the result is negative, robot needs to turn left
+<li>If the result is positive, robot needs to turn right<br/>
 
 <b>Quadrant 3: Arushi</b>
 
