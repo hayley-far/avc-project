@@ -49,6 +49,7 @@ Quadrant 2 function:<br/>
 <li>Compare the isBlack function with the Index vector. (multiply the values together from the vectors with the same index and adding it all to the total)<br/>
 <li>If the result is negative, robot needs to turn left
 <li>If the result is positive, robot needs to turn right<br/>
+<br/>
 
 <b>Quadrant 3: Arushi</b>
 
