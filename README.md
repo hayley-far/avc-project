@@ -44,7 +44,7 @@ Quadrant 2 function:<br/>
 <li>Get index of all the times when 1 occurs in the vector, and multiply it by the same index in the index vector.<br>
 <li>If indexAvg < middleIndex: TURN RIGHT (increase speed of left wheel)
 <li>If indexAvg = middleIndex (or close to the middle): Continue straight
-<>If indexAvg > middleIndex: TURN LEFT (increase speed of right wheel)<br/>
+<li>If indexAvg > middleIndex: TURN LEFT (increase speed of right wheel)<br/>
 <li>Index vector (negative values (on the left) and positive values (on the right) with zero in the middle)<br/>
 <li>Compare the isBlack function with the Index vector. (multiply the values together from the vectors with the same index and adding it all to the total)<br/>
 <li>If the result is negative, robot needs to turn left
