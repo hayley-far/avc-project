@@ -130,7 +130,12 @@ Quadrant 2 function:<br/>
 <li>Avoid obstacles<br/>
 
 **General Design of Hardware**<br/>
-[]
+The design should implement a few core ideas:
+ <li> Compact length for a smaller overall footprint to move around objects more easily
+ <li> Wide wheel base for more efficient torque application and more control.
+ <li> The wheels are to be mounted so the center of gravity is between the front wheels, and the rear slip pad.
+ <li> The center of gravity should be as low as possible for improved stability. To this end, the battery should be mounted beneath the base plate, and the R.Pi should be on top. 
+ 
 
 **Road Map**
 | Start Date | Task Description | Responsible Team Member | End Date |
