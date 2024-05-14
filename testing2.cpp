@@ -1,0 +1,276 @@
+#include <iostream> 
+#include <math.h>  
+#include <vector> 
+#include "E101.h"
+
+//Assuming  that the dimensions of the camera is the same as with the ruby program.
+
+using namespace std; 
+
+//connecting and exchanging messages to get password
+bool open_gate() {
+    char server_addr[] = "130.195.3.53"; // 
+
+    //gate-opening server port number
+    int port = 1024;
+
+    // Connecting to the server
+    int client = connect_to_server(server_addr, port);
+    //if successful, it will return 1
+    if (client == -1) {
+        cerr << "Error: Failed to connect to the server" << endl;
+        return false;
+    }
+
+    // Send message to open the gate
+    char message[] = "Please";
+    send_to_server(message);
+
+    // Get password from the server and send it back
+    char response[24];
+    receive_from_server(response);
+    send_to_server(response);
+
+    set_motors(5, 30);
+    hardware_exchange();
+
+    return true; 
+}
+
+//chars not string for message
+//isBlack function: this will need practical testing with the hardware to check values are detecting the black and white pixels correctly
+bool isBlack(int row, int col){
+	int average = (int)get_pixel(row, col, 3);
+	if (average < 60){//condition to check if average is below the threshold (black pixel)
+		return true;
+	}else{ //(white pixel)
+		return false;
+	}
+}
+
+bool isRed(int row, int col){
+	int red, green, blue;
+	red = (int)get_pixel(row, col, 0);
+	green = (int)get_pixel(row, col, 1);
+	blue = (int)get_pixel(row, col, 2);
+	if(red>green*1.5 && red>blue*1.5){
+		return true;
+	}
+	else{
+		return false;
+	}
+}
+
+void turnRight(){
+//	for(int a = 0; a<angle; a++){
+		//assume n=1 is left motor
+		set_motors(1,60);
+		hardware_exchange();
+		sleep1(200);
+//	}
+//	set_motors(1,48);
+//	hardware_exchange();
+}
+
+void turnLeft(){
+//	for(int a = 0; a<angle; a++){
+		// assume n=3 is right motor
+		set_motors(3,30);
+		hardware_exchange();
+		sleep1(200);
+//	}
+//	set_motors(3,48);
+//	hardware_exchange();
+}
+
+void moveForwards(){
+	set_motors(1,60);
+	set_motors(3,30);
+	hardware_exchange();
+	sleep1(1000);
+	set_motors(1,48);
+	set_motors(3,48);
+	hardware_exchange();
+}
+
+void moveCamera(){
+//camera is using motor n=5
+//change between camera angles  when swapping the quadrant code
+}
+
+void stop(){
+// a function to stop
+}
+
+
+void openGate(){
+// open gate and connect to server
+}
+
+void quadrant2(){
+	std::vector<int> index;
+	std::vector<int> colors;
+	// 320 divided by 2
+	int middle = 160;
+	//set the row value to be half way down the image (this could be changed in testing later or changed for different quadrant testing)
+	int row = 120;
+	int width = 320;
+		//make index vector with values ranging from -160 to 159 with zero in the centre
+		//this is to make the length of the vector the same as the length of the colour vector
+		cout<<"index value: ";
+		for (int num = 0; num < width; num++){
+			index.push_back(num - middle);
+			cout<<index[num];
+		}
+		cout<<endl;
+		//create array of 1s and 0s if pixel is black or white
+		cout<<"colour value: ";
+		int count = 0;
+		for (int col = 0; col < width; col++){
+			//add one to the array if the colour is black
+			if(isBlack(row, col)){
+				colors.push_back(1);
+				count++;
+			//adds zero to the array if the pixel is white
+			}else{
+				colors.push_back(0);
+			}
+			cout<<colors[col];
+		}
+		
+		if(count == 0){
+			turnLeft();
+		}
+		
+		//loop over all of the items in both of the vectors, multiply them together and add to the total
+		int error = 0;
+		int ind = 0;
+		for(int i : colors){
+			int color = colors[ind];
+			int indx = index[ind];
+			error += color * indx;
+			ind++;
+		}
+		cout<<"error: "<<error<<endl;
+		int range = 700;
+		while (error < 0-range){ 
+			//if statements if the total is negative (call turnLeft function)
+			turnLeft();
+			moveForwards();
+		}
+		while (error > range){
+			//robot is greater than 0, call turnRight
+			turnRight();
+			moveForwards();
+		}
+		moveForwards();
+		
+}
+
+void quadrant3(){
+	int midRow = 160;
+	int width = 320;
+	//int height = 240;
+	int range = 50;
+	std::vector<int> colors;
+	//adds values of 1s and 0s if pixel is black or white
+		for (int col = 0; col < width; col++){
+			//add one to the array if the colour is black
+			if(isBlack(midRow, col)){
+				colors.push_back(1);
+			//adds zero to the array if the pixel is white
+			}else{
+				colors.push_back(0);
+			}
+		}
+	// add upp all values in color vector
+	/*ideally, if the whole intersection is black (can go left or right) then adding up most of the values in
+	 the vector should give near 320 */
+	 int total1 = 0;
+	 for(int i : colors){
+		 total1 = total1 + i; 
+	 }
+	 int total2 = 0;
+	 // for each index from start of vector of indexes to middle
+	for(int a = 0; a < width/2; a++){
+		// for each color
+		for(int i : colors){
+		 total2 = total2 + i; 
+		 }
+	}	
+	 int total3 = 0;
+	 // for each index from mid of vector of to end
+	for(int a = width/2; a <= width; a++){
+		// for each color
+		for(int i : colors){
+		 total3 = total3 + i; 
+		 }
+	} 
+	 // check if the total amount of black in a row is equal to width
+	 if(total1 > width - range && total1 < width + range){
+		 // always make the robot turn right if there is an intersection
+		 turnLeft();
+	 } 
+	 
+	 /* THESE CONDITIONS ONLY HAPPEN IF TOTAL BLACK IN ROW IS NOT EQUAL TO 320 */
+	 
+	// now checking if left side mainly has black
+	// if no of black pixels is between 160+range or 160-range --> there is mainly black on left 
+	else if(total2 >= midRow - range && total2 <= midRow + range){
+		turnLeft();
+	}
+	// now checking if right side mainly has black
+	// if no of black pixels is between 160+range or 160-range --> there is mainly black on right 
+	else if(total3 >= midRow - range && total3 <= midRow + range){
+		turnRight();
+	}
+	
+	// clear vector once the robot has made its decision and turned right/left
+	colors.clear();
+	// re-add values to vector  for every column in middle row 160
+	for(int col = 0; col < width; col++){
+		// adds 1 if black
+		if(isBlack(midRow, col)){
+				colors.push_back(1);
+		//adds zero to the array if the pixel is white
+		}else{
+				colors.push_back(0);
+		}
+	}
+	// once again add all the values in the new color vector 
+	//now that its been cleared and new values added
+	int total4 = 0;
+	 for(int i : colors){
+		 total4 = total4 + i; 
+	 }
+	 // if the total4 is LESS than 160 - range*2, not enough back pixels 
+	 if(total4 < 160 - range*2){
+		 // therefore, turn right 180 degree
+		 turnRight();
+	 }
+}
+ 
+int main(){
+	//infinite while loop for the robot, all code MUST go inside this loop
+	int err = init(0);
+	cout<<"error:"<<err<<endl;
+	int count = 0;
+	open_screen_stream();
+	take_picture();
+	update_screen();
+	while(1){
+		open_gate();
+		int i = 0;
+		while(i < 10){
+			take_picture();
+			update_screen();
+			quadrant2();
+			i++;
+		}
+		//quadrant3();
+		//all code must go before this break statement
+		break;
+	}
+
+   return 0; 
+}
